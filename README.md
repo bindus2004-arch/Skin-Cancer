@@ -66,7 +66,6 @@ The **"Human Against Machine with 10000 training images"** (HAM10000) dataset co
 1. **Clone the repository**
    ```bash
    git clone https://github.com/bindus2004-arch/Skin-Cancer.git
-   cd Skin-Cancer-MNIST-HAM10000
 2. **Install dependencies**
 (Optional if using Google Colab)
 
